@@ -1,0 +1,5 @@
+@media (hover: hover) {
+[data-framer-name="Team Photo"] img { filter: grayscale(1); transition: filter 0.6s cubic-bezier(0.2, 0, 0, 1); }
+[data-framer-name="Team Card"]:hover [data-framer-name="Team Photo"] img, [data-framer-name="Team Card"]:focus-within [data-framer-name="Team Photo"] img { filter: grayscale(0); }
+}
+@media (hover: hover) and (prefers-reduced-motion: reduce) { [data-framer-name="Team Photo"] img { transition: none; } }

@@ -1,0 +1,5 @@
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+[data-framer-name=&quot;Statement&quot;] { display: block !important; line-height: 0 !important; }
+[data-framer-name=&quot;Statement&quot;] &gt; .framer-text { display: inline !important; color: var(--token-06d38dbf-2be3-45c6-9927-3345e823b005) !important; -webkit-text-fill-color: transparent; background-image: var(--text-fill-img, linear-gradient(color-mix(in srgb, var(--token-06d38dbf-2be3-45c6-9927-3345e823b005) 22%, transparent), color-mix(in srgb, var(--token-06d38dbf-2be3-45c6-9927-3345e823b005) 22%, transparent))); background-repeat: no-repeat; background-size: 100% 100%; -webkit-background-clip: text; background-clip: text; -webkit-box-decoration-break: slice; box-decoration-break: slice; }
+[data-framer-name=&quot;Statement&quot;] &gt; .framer-text .framer-text { -webkit-text-fill-color: transparent; }
+}

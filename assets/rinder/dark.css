@@ -1,0 +1,23 @@
+/* Paleta escura fixa da página inicial, inclusive quando o sistema usa o tema claro. */
+:root {
+  color-scheme: dark;
+  background: #0b0b0c;
+}
+
+html[data-theme="dark"] body {
+  --token-4141d8a8-630a-4895-aded-390aaa868c4a: #0b0b0c;
+  --token-2994c3ef-75a6-43d2-9108-ddda355ab54d: #141416;
+  --token-2ddee882-3ad3-4398-88f2-cc3f80ab2c5b: #18181a;
+  --token-7ef326ef-f23b-4e7f-8575-0607699e411f: #262628;
+  --token-37ce053e-b9b9-40cb-adda-54f1540626f7: #3b3b3f;
+  --token-06d38dbf-2be3-45c6-9927-3345e823b005: #f4f4f2;
+  --token-2ee0fc3f-ca47-465f-8d9b-d5ac29d4268e: #c3c3c8;
+  --token-46d17c16-2972-483f-9c9e-d046e0a526fd: #97979d;
+  --token-8bf21628-1f4a-43e5-845a-e0979d6bdf9f: #0b0b0c;
+  --token-3845d6be-75d8-42e2-809b-2e6db2350296: #46c77f;
+  --token-4969bd9d-bef2-489f-9a1c-ecb62bc13575: #fff;
+  --token-b72d2780-bcb3-4043-a7d8-c80fda15f81c: #ffffffc7;
+  --token-77d1719e-bc05-40a7-a871-6408dd7c63e9: #ffffff3d;
+  --token-efc65989-9c7d-43d4-927e-94858ec9f731: #0b0b0cd1;
+  --token-7b17a4de-06ac-4949-85af-959a446f6f59: #0b0b0c;
+}
