@@ -64,5 +64,7 @@ contactForm.addEventListener('submit', async (event) => {
     contactStatus.textContent = 'Não foi possível enviar agora. Tente novamente.';
   } finally {
     submitContact.disabled = false;
+    contactStatus.tabIndex = -1;
+    contactStatus.focus();
   }
 });

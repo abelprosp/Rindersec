@@ -9,6 +9,15 @@
   --rinder-line: #30343b;
   --rinder-gutter: clamp(1.25rem, 5vw, 4.5rem);
   --rinder-max-width: 1440px;
+  --rinder-space-1: .5rem;
+  --rinder-space-2: .75rem;
+  --rinder-space-3: 1rem;
+  --rinder-space-4: 1.5rem;
+  --rinder-space-5: 2rem;
+  --rinder-text-sm: .85rem;
+  --rinder-text-md: 1rem;
+  --rinder-text-lg: 1.1rem;
+  --rinder-card-pad: 36px 42px;
 }
 
 html { scroll-behavior: smooth; }
@@ -16,7 +25,7 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
 #main :is(#inicio, #empresa, #solucoes, #tecnologia, #metodologia, #planos, #perguntas, #contato) {
   scroll-margin-top: 5rem;
 }
-#main a:focus-visible, #main button:focus-visible, #main summary:focus-visible {
+a:focus-visible, button:focus-visible, summary:focus-visible {
   outline: 2px solid var(--rinder-accent);
   outline-offset: 4px;
 }
@@ -57,7 +66,7 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
 .rinder-nav a[href="#contato"] {
   padding-inline: 1rem;
   border-radius: 6px;
-  border: 1px solid #865232;
+  border: 1px solid var(--rinder-accent);
   color: var(--rinder-accent);
 }
 .rinder-nav a:hover, .rinder-footer a:hover { color: var(--rinder-accent-hover); }
@@ -248,7 +257,7 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
   display: flex;
   align-items: flex-end;
   min-height: 300px;
-  padding: 36px 42px;
+  padding: var(--rinder-card-pad);
   overflow: hidden;
   border: 1px solid var(--rinder-line);
   border-radius: 20px;
@@ -309,7 +318,7 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
   gap: 1rem;
   min-height: 44px;
   padding: 1rem .125rem;
-  font-size: 1.1rem;
+  font-size: var(--rinder-text-lg);
   font-weight: 600;
   cursor: pointer;
 }
@@ -346,7 +355,7 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
 }
 .rinder-footer-links h2 { margin: 0 0 .8rem; font-size: 1rem; }
 .rinder-footer-links ul { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
-.rinder-footer-links li a { color: var(--rinder-subtle); }
+.rinder-footer-links li a { color: var(--rinder-subtle); display: inline-flex; align-items: center; min-height: 32px; }
 .rinder-footer .rinder-footer-contact {
   display: inline-grid;
   gap: .15rem;
@@ -433,8 +442,8 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
   html { scroll-behavior: auto; }
 }
 
-.rinder-contact-panel {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+@media (min-width: 901px) {
+  .rinder-contact-panel { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
 }
 .rinder-contact-form {
   padding: clamp(1rem, 2.5vw, 2rem);
@@ -446,7 +455,7 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
 .rinder-contact-form h3 { margin: 0 0 1.25rem; font-size: 1.3rem; }
 .rinder-form-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
 .rinder-form-fields label { font-weight: 600; min-width: 0; }
-.rinder-form-fields label span, .rinder-form-note { color: var(--rinder-subtle); font-size: .85rem; font-weight: 400; }
+.rinder-form-fields label span, .rinder-form-note { color: var(--rinder-subtle); font-size: var(--rinder-text-sm); font-weight: 400; }
 .rinder-form-fields input, .rinder-form-fields textarea {
   display: block;
   box-sizing: border-box;
@@ -454,7 +463,7 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
   margin-top: .3rem;
   padding: .65rem .75rem;
   min-height: 44px;
-  border: 1px solid #535760;
+  border: 1px solid #7a7f88;
   border-radius: 8px;
   background: var(--rinder-panel);
   color: var(--rinder-text);
@@ -468,7 +477,7 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
 .rinder-contact-form button { border: 0; cursor: pointer; font-family: inherit; font-size: 1rem; }
 .rinder-contact-form button:disabled { opacity: .65; cursor: wait; }
 .rinder-form-status { margin: .75rem 0 0; color: var(--rinder-text); }
-.rinder-form-status:empty { display: none; }
+.rinder-form-status:empty { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0; }
 
 .rinder-support {
   position: fixed;
@@ -531,9 +540,6 @@ body, #main [data-layout-template] { background: var(--rinder-canvas); }
 .rinder-support-panel a { color: var(--rinder-accent); text-underline-offset: 4px; }
 .rinder-footer-bottom { padding-right: 8rem; }
 
-@media (max-width: 900px) {
-  .rinder-contact-panel { grid-template-columns: 1fr; }
-}
 @media (max-width: 520px) {
   .rinder-form-fields { grid-template-columns: 1fr; }
   .rinder-footer-bottom { padding-right: 0; padding-bottom: 5rem; }
